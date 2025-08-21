@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Profile</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #ffe6f2, #f9f0ff);
+      color: #4a235a;
+      display: flex;
+    }
+
+    /* Sidebar */
+    nav {
+      width: 220px;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #ff80bf, #c084fc);
+      color: white;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding: 30px 15px;
+      box-shadow: 2px 0 8px rgba(128, 0, 128, 0.2);
+    }
+
+    nav h1 {
+      font-size: 22px;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    nav a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin: 12px 0;
+      font-weight: 500;
+      padding: 8px 12px;
+      border-radius: 8px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffe6f9;
+    }
+
+    /* Content wrapper */
+    .content {
+      margin-left: 220px; /* para di matakpan ng sidebar */
+      width: calc(100% - 220px);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: #fff0f6;
+    }
+
+    .hero img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #ff80bf;
+      box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+    }
+
+    .hero h2 {
+      margin-top: 15px;
+      font-size: 26px;
+      color: #8e44ad;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #6d214f;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    section {
+      background: white;
+      padding: 25px;
+      margin-bottom: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(200, 100, 180, 0.15);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 22px rgba(200, 100, 180, 0.25);
+    }
+
+    section h3 {
+      margin-bottom: 15px;
+      color: #d63384;
+      text-transform: uppercase;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .contact p {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #ff80bf, #c084fc);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+      margin-left: 220px; /* align with content */
+    }
+
+    .social-links {
+      margin-top: 10px;
+    }
+
+    .social-links a {
+      color: #d63384;
+      margin: 0 10px;
+      font-size: 20px;
+      transition: transform 0.2s, color 0.2s;
+    }
+
+    .social-links a:hover {
+      transform: scale(1.2);
+      color: #8e44ad;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        width: 180px;
+      }
+      .content {
+        margin-left: 180px;
+        width: calc(100% - 180px);
+      }
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      nav h1 {
+        width: 100%;
+        margin-bottom: 10px;
+      }
+      nav a {
+        margin: 5px;
+      }
+      .content, footer {
+        margin-left: 0;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <nav>
+    <h1>Jessa Alloy</h1>
+    <a href="#about">About</a>
+    <a href="#hobbies">Hobbies</a>
+    
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+     <a href="#talent">Talent</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="content">
+    <div class="hero">
+      <img src="jessa.jfif" alt="Profile">
+      <h2>Jessa Alloy</h2>
+      <p> IT Student  </p>
+    </div>
+
+    <div class="container">
+      <section id="about">
+        <h3>About Me</h3>
+        <p>Hello! My name is <strong>Jessa S. Alloy</strong>. I am 22 years old and I live in Suyo, Ilocos Sur.
+          I'm Single, Roman Catholic. My motto inlife is "Live the best version of yourself cauz why not? We only live ones"
+          </p>
+      </section>
+
+      <section id="hobbies">
+        <h3>Hobbies</h3>
+        <ul>
+          <li>Watch K-Drama</li>
+          <li>Manlait(joke)</li>
+          <li>Playing Basketball/Badminton</li>
+          <li>Play with babies</li>
+          <li>Hiking</li>
+          <li>Nature Ride</li>
+        </ul>
+      </section>
+
+      
+
+      <section id="skills">
+        <h3>Skills</h3>
+        <ul>
+          <li>Time management</li>
+          <li>Good Communication </li>
+          <li>Sociable</li>
+          <li>Initiative</li>
+
+        </ul>
+      </section>
+
+      
+
+      <section id="talent">
+        <h3>Talent</h3>
+        <ul>
+          <li>Dance</li>
+          <li>Sing</li>
+          <li>Caligraphy</li>
+        </ul>
+      </section>
+
+      <section id="education">
+        <h3>Education</h3>
+        <ul>
+          <li>Uso Elementary School</li>
+          <li>The Sister of Mary School INC.</li>
+          <li>ISPSC Tagudin Campus(BSIT)</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="contact">
+        <h3>Contact</h3>
+        <p><strong>Email:</strong> alloyjessa@gmail.com</p>
+        <p><strong>Phone:</strong> 09491993817</p>
+        
+
+        <div class="social-links">
+          <a href="" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      &copy;  All Rights Reserved
+    </footer>
+  </div>
+</body>
+</html>
